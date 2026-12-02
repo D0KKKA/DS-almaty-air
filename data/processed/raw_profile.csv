@@ -1,0 +1,9 @@
+source,variable,dtype,rows,missing,unique,duplicate_time
+air_quality_utc.json,time,str,35112,0,35112,0
+air_quality_utc.json,pm2_5,float64,35112,5184,725,0
+air_quality_utc.json,pm10,float64,35112,5184,894,0
+air_quality_utc.json,nitrogen_dioxide,float64,35112,5184,1581,0
+weather.json,time,str,35112,0,35112,0
+weather.json,temperature_2m,float64,35112,0,566,0
+weather.json,relative_humidity_2m,int64,35112,0,84,0
+weather.json,wind_speed_10m,float64,35112,0,463,0

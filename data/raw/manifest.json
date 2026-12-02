@@ -1,0 +1,38 @@
+{
+  "air_quality_utc.json": {
+    "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=43.2389&longitude=76.8897&start_date=2021-12-31&end_date=2026-01-01&timezone=UTC&hourly=pm2_5%2Cpm10%2Cnitrogen_dioxide&domains=cams_global",
+    "retrieved_utc": "2026-12-02T17:09:12.850639+00:00",
+    "sha256": "9bcb7e479c32d2a53cc869be4cbe6c7fe9409637f06ebe919440cca4a27f4282",
+    "rows": 35112,
+    "units": {
+      "time": "iso8601",
+      "pm2_5": "μg/m³",
+      "pm10": "μg/m³",
+      "nitrogen_dioxide": "μg/m³"
+    },
+    "grid": {
+      "latitude": 43.199997,
+      "longitude": 76.899994,
+      "elevation": 817.0,
+      "timezone": "GMT"
+    }
+  },
+  "weather.json": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.2389&longitude=76.8897&start_date=2021-12-31&end_date=2026-01-01&timezone=UTC&hourly=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m&wind_speed_unit=ms&models=era5",
+    "retrieved_utc": "2026-12-02T17:08:05.670812+00:00",
+    "sha256": "93bece28c5c113ede2ae5273ef13708d449b50d3731678a96b6520f16db0139c",
+    "rows": 35112,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "°C",
+      "relative_humidity_2m": "%",
+      "wind_speed_10m": "m/s"
+    },
+    "grid": {
+      "latitude": 43.25,
+      "longitude": 77.0,
+      "elevation": 817.0,
+      "timezone": "GMT"
+    }
+  }
+}

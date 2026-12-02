@@ -1,0 +1,22 @@
+{
+  "expected_hours": 35065,
+  "complete_hours": 29899,
+  "missing_pm25": 5166,
+  "invalid_values": {
+    "pm25": 0,
+    "pm10": 0,
+    "no2": 0,
+    "temperature": 0,
+    "humidity": 0,
+    "wind": 0
+  },
+  "duplicate_utc": 0,
+  "duplicated_wall_clock": 1,
+  "iqr_upper": 52.95,
+  "outlier_hours": 1479,
+  "first_valid": "2022-08-04 06:00:00+06:00",
+  "valid_days": 1246,
+  "main_days": 1096,
+  "days_25_hours": 1,
+  "timezone": "Asia/Almaty (IANA historical rules)"
+}

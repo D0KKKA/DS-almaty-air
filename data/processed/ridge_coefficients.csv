@@ -1,0 +1,16 @@
+feature,coefficient
+weather__temperature,-6.119799828215086
+weather__wind,1.5560802397927265
+weather__humidity,-1.5611383573167026
+calendar__month_1,2.7592586329021276
+calendar__month_2,2.0710547451112777
+calendar__month_3,1.3969063839638118
+calendar__month_4,0.671060990396062
+calendar__month_5,0.06899760640674306
+calendar__month_6,-0.5516688072571264
+calendar__month_7,-0.7360525982426591
+calendar__month_8,-1.1997970376556812
+calendar__month_9,-1.5784405895765916
+calendar__month_10,-1.7671205746886176
+calendar__month_11,-0.6356805112550941
+calendar__month_12,-0.4985182401042841
